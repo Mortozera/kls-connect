@@ -1,3 +1,3 @@
 # KLS Connect
 
-Aplicativo complementar Android do KLSLauncher. Versão inicial 0.1.0: estrutura e interface de estado, sem pareamento funcional. A comunicação local autenticada, QR Code e comandos remotos ainda precisam ser implementados em ambos os aplicativos. Não utiliza o serviço LiteDash Connect. O workflow Android gera um APK de teste.
+Protótipo de pareamento local autenticado usando o protocolo Link v1 existente do KLSLauncher. Aceita conteúdo textual do QR, responde ao handshake HMAC e usa AES-GCM. Não possui leitor de câmera, persistência de chave ou comandos remotos nesta etapa. Testar em rede Wi-Fi privada; manter o app aberto. Não compartilhe o conteúdo do QR.
